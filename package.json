@@ -1,0 +1,16 @@
+{
+  "name": "meow-ledger-android",
+  "version": "1.0.4",
+  "private": true,
+  "description": "喵喵账本独立 Android 安装版",
+  "scripts": {
+    "preview": "node scripts/serve.js",
+    "test": "node --test tests/ledger.test.js tests/comprehensive.test.js",
+    "test:browser": "node tests/browser.cjs",
+    "test:android": "node tests/android.cjs",
+    "build:apk": "node scripts/build-android.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-29",
+  "version": "1.0.4",
+  "versionCode": 10004,
+  "package": "com.meowledger.app",
+  "sha256": "171f9471dbdaa2064f329b026d23dda98789fb91f50d4149de123ef32166a18a",
+  "apkBytes": 170331,
+  "logicTests": {
+    "passed": 35,
+    "failed": 0
+  },
+  "browserRegression": "passed",
+  "androidInterfaceSimulation": "passed",
+  "signature": "v2,v3 verified, same certificate as 1.0.3",
+  "originalFilesChecked": 104,
+  "originalChangedFiles": [],
+  "deviceTesting": "not performed"
+}
