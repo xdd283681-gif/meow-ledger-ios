@@ -1,0 +1,22 @@
+{
+  "name": "meow-ledger-web",
+  "version": "1.4.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "dev": "node scripts/serve.cjs",
+    "test": "node tests/web.cjs",
+    "test:reports": "node tests/reimbursement.cjs",
+    "test:reports:web": "node tests/report-web.cjs",
+    "test:batch": "node tests/batch-web.cjs",
+    "test:webkit": "node tests/run-webkit.cjs",
+    "test:public:stats": "node tests/public-statistics.cjs",
+    "test:public:web": "node tests/public-layout.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  },
+  "dependencies": {
+    "exceljs": "4.4.0"
+  }
+}
