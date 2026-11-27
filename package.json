@@ -1,0 +1,16 @@
+{
+  "name": "meow-ledger",
+  "version": "1.0.2",
+  "private": true,
+  "description": "喵喵主题微信记账小程序",
+  "scripts": {
+    "preview": "node scripts/serve.js",
+    "test": "node --test tests/ledger.test.js tests/comprehensive.test.js",
+    "test:browser": "node tests/browser.cjs",
+    "assets": "node scripts/render-assets.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "sharp": "0.35.5"
+  }
+}
