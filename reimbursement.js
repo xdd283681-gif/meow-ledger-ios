@@ -43,7 +43,7 @@
         else if (row.spec) values[1] += ' ' + row.spec;
         totals[kind.column] += row.amount;
         const added = sheet.addRow(values);
-        added.getCell(1).numFmt = 'yyyy"年"m"月"d"日"';
+        added.getCell(1).numFmt = 'mm"月"dd"日"';
       }
       const dataEnd = sheet.rowCount;
       // Two blank lines match the supplied reimbursement template, without demo entries.
@@ -59,7 +59,7 @@
         const line = sheet.getRow(r); line.height = 14.1;
         for (let c = 1; c <= columnCount; c++) {
           const cell = line.getCell(c);
-          cell.font = { name: '宋体', size: r === 1 ? 11 : 10, bold: r === 2 || r >= subtotal.number, color: { argb: 'FF000000' } };
+          cell.font = { name: '宋体', size: 11, bold: r === 2 || r >= subtotal.number, color: { argb: 'FF000000' } };
           cell.alignment = { horizontal: 'center', vertical: 'middle', shrinkToFit: true };
           cell.border = border;
           if (r > 2 && c >= 3 && (c <= 5 || group === 'general' && c === 6)) cell.numFmt = '0.00';
